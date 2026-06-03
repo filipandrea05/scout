@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sito Scout di Andrea</title>
+    <style>
+        /* Sfondo scuro e font per tutta la pagina */
+        body { 
+            background-color: #121212; 
+            font-family: Arial, sans-serif;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        /* Stile per i titoli principali */
+        h1 {
+            text-align: center;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        /* Contenitore: mette il testo a sinistra e la foto a destra */
+        .sezione-affiancata {
+            display: flex;
+            align-items: center;       /* Allinea al centro foto e testo verticalmente */
+            justify-content: center;   /* Centra il blocco nello schermo */
+            gap: 40px;                 /* Spazio tra il testo e la foto */
+            max-width: 1000px;         /* Impedisce alla pagina di allargarsi troppo */
+            margin: 0 auto 50px auto;  /* Centra il blocco e dà spazio sotto */
+        }
+
+        /* Controlla lo spazio del testo dentro la sezione */
+        .testo-sezione {
+            flex: 1;                   /* Prende lo spazio a sinistra */
+        }
+
+        .testo-sezione h4 {
+            line-height: 1.6;          /* Rende il testo più leggibile */
+            margin-bottom: 15px;
+        }
+
+        /* Stile per le immagini */
+        .immagine-scout {
+            width: 380px;              /* Larghezza della foto */
+            height: 260px;             /* Altezza della foto */
+            object-fit: cover;         /* Taglia la foto senza deformarla */
+            border-radius: 8px;        /* Arrotonda gli angoli della foto */
+            border: 2px solid #333;    /* Un leggero bordo per risaltare sullo scuro */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- INTRODUZIONE -->
+    <h1>ciao!</h1>
+    <h4 style="text-align: center;">io sono <button>Andrea</button></h4>
+    <h4 style="text-align: center; margin-bottom: 60px;">questo sito web è nato per gli scout</h4>
+
+
+    <!-- PRIMA SEZIONE: PERCHÉ FARE SCOUT -->
+    <h1>perché fare scout?</h1>
+    
+    <div class="sezione-affiancata">
+        <div class="testo-sezione">
+            <h4>Io consiglio vivamente di fare gli scout per uscire di casa, divertirsi in compagnia, stare insieme agli altri e imparare cose nuove. a torri di quartesolo sono bravissimi in questo</h4>
+            <h4>ma soprattutto perché fare scout non vuol dire solo uscire, imparare ecc... ma vuol dire anche cose negative come affrontare le avversità insieme o solo con il proprio gruppo. Qualunque sia il motivo gli scout servono per imparare a superarlo in gruppo e in modo intelligente.</h4>
+        </div>
+        <!-- Ora usa la foto dello zaino che hai scaricato sul computer -->
+        <img class="immagine-scout" src="zaino.jpg" alt="Zaino scout">
+    </div>
+
+
+    <!-- SECONDA SEZIONE: COSA SI PUÒ IMPARARE -->
+    <h1>cosa si può imparare?</h1>
+
+    <div class="sezione-affiancata">
+        <div class="testo-sezione">
+            <h4>Negli scout si imparano moltissime cose pratiche e di vita. Si impara a orientarsi con la bussola, a fare i nodi, ad accendere un fuoco in sicurezza e a montare le tende per il campeggio.</h4>
+            <h4>Ma la cosa più importante che si impara è la responsabilità: prendersi cura della propria squadra, collaborare per cucinare e capire come organizzarsi in mezzo alla natura contando gli uni sugli altri.</h4>
+        </div>
+        <!-- Ora usa la foto del fuoco che hai scaricato sul computer -->
+        <img class="immagine-scout" src="fuoco.jpg" alt="Scout attorno al fuoco">
+    </div>
+
+    <h1>contattaci!</h1>
+
+    <div class="sezione-affiancata">
+    <div class="testo-sezione">
+            <h4>Contatta il numero: <button>+39 **********</button></h4>
+            <h4>A torri di quartesolo di sabato o domenica a partire dall'anno prossimo iscrivi tuo figlio o tua figlia.</h4>
+        </div>
+        <!-- Ora usa la foto del fuoco che hai scaricato sul computer -->
+        <img class="immagine-scout" src="2.jpg" alt="Scout attorno al fuoco">
+    </div>
+
+</body>
+</html>
+
